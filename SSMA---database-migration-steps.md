@@ -13,4 +13,4 @@ SQL Server Migration Assistant for Access (SSMA) could be downloaded from [here]
 1. Go to **Type Mapping** section.
 1. Change default type mapping for `byte` type from `tinyint` to `int`.
 
-![Configuring SSMA](resources/ssma-configure-default-project.png)
+![Configuring SSMA](https://github.com/dyakonoff/access-to-cuba-migration-samples/blob/master/resources/ssma-configure-default-project.png)
