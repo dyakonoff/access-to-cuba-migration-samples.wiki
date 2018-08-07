@@ -59,7 +59,7 @@ Allow SSMA to finish migration process and check the results.
 There are might be some errors and warnings during migration. So, review them. Please note that MS SQL doesn't support MS Access `Attachment` field type. 
 If we have to save images and files into CUBA entities, then `FileDescriptor [sys$FileDescriptor]` type could be added to the tables later manually.
 
-![Review results](/images/ssma-conversion-finished.png)
+![Review results](images/ssma-conversion-finished.png)
 
 ![Review results](images/ssma-review-results-1.png)
 
