@@ -51,7 +51,7 @@ Do not check **Link Tables** checkbox.
 
 After SSMA has loaded Access DB metainformation, select all tables to be copied from MS Access DB to the new MS SQL Server DB.
 
-![Select all tables to migrate](images/ssma-select-all-tables-to migrate.png)
+![Select all tables to migrate](images/ssma-select-all-tables-to-migrate.png)
 
 #### 10. Do migration
 
