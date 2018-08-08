@@ -2,7 +2,7 @@
 
 1. [Prepare MS Access DB for migration](Prepare-Access-DB)
 1. [Migrate Access database to MS SQL with SSMA tool](Migrating-DB-with-SSMA)
-1. Generate CUBA application
+1. [Generate CUBA application](Generating-CUBA-application)
 1. Tweak Java classes and main menu
 
 ## Next steps
