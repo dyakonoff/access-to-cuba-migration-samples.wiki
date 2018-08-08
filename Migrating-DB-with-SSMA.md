@@ -1,4 +1,4 @@
-# Steps to migrate database with SSMA for Access
+## Steps to migrate database with SSMA for Access
 
 This page covers the steps of migrating MS Access database to MS SQL server for further building a CUBA-platform application with this migrated db.
 
