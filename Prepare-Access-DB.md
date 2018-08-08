@@ -1,4 +1,4 @@
-## Convert table, field and indexes names
+## Convert tables, fields and indexes names
 
 To smooth database migration with SSMA tool and making Java and SQL code in CUBA application cleaner it's better to remove all non-alphanumerical symbols and underscore from the names of MS Access tables, fields and indexes. 
 Although it's possible to do this manually, [this VBA script](https://github.com/dyakonoff/access-to-cuba-migration-samples/tree/master/vba) would streamline the process significantly.
