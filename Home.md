@@ -9,6 +9,8 @@
 
 Next steps to make the full functional CUBA application that could replace MS Access one are:
 
-1. Generate reports
+1. Generate reports.
+1. Add business-logic required to the new CUBA application.
 1. Edit auto-generated UI screens in CUBA application.
+
 
