@@ -1,0 +1,1 @@
+## Generating CUBA applicatoion from database
