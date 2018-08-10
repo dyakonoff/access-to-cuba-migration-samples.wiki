@@ -10,6 +10,8 @@ This is a guide of how to generate a new CUBA application from the given DB in M
 
 You need to specify connection parameters for your MS SQL database. Please note, that MS SQL server should allow TCP/IP connection and have SQL Server Authentication (login and password) enabled.
 
+Enable the **SQL Server and Windows Authentication** mode and **_sa_** user to login as it is shown [here](https://msdn.microsoft.com/en-us/library/ms188670.aspx). Remember the password for **_sa_**, it will be used for connecting to the database from our CUBA application
+
 ![mssql-01-configuration](images/mssql-01-configuration.png)
 
 ![mssql-network-configuration](images/mssql-network-configuration.png)
