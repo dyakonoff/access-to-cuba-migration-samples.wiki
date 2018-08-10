@@ -1,4 +1,4 @@
-## How to migrate MS Access application to CUBA platform
+## MS Access to CUBA migration, step-by-step guide
 
 1. [Prepare MS Access DB for migration](Prepare-Access-DB)
 1. [Migrate Access database to MS SQL with SSMA tool](Migrating-DB-with-SSMA)
