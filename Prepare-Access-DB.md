@@ -20,7 +20,7 @@ Create new northwind database for our testing purposes out of the template that 
 
 1. Open the database you want to convert with MS Access *(for example the `northwind.accdb` you have created on the previous step)*.
 1. Open VBA editor.
-  * If you don't have it, run MS Office installation tool and check VBA for installation. However, most of us should have VBA editor installed already, since this is a default option).
+    * If you don't have it, run MS Office installation tool and check VBA for installation. However, most of us should have VBA editor installed already, since this is a default option).
 1. Import VBA script you have downloaded before.
 1. Run this script.
 
