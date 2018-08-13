@@ -13,7 +13,7 @@ CUBA platform is not just a no-code or a low-code platform that hides everything
 As the result, most routine operations will be handled by CUBA Studio. However, business logic along with specific screens design will be transferred to the new application manually.
 
 1. [Prepare MS Access DB for migration](Prepare-Access-DB)
-1. Configuring MS SQL Express Server
+1. [Configuring MS SQL Express Server](Configuring-MS-SQL-Express)
 1. [Migrate Access database to MS SQL with SSMA tool](Migrating-DB-with-SSMA)
 1. [Generate CUBA application](Generating-CUBA-application)
 1. Tweak Java classes and main menu

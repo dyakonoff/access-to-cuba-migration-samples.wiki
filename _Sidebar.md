@@ -5,3 +5,7 @@
 1. Running CUBA application
 1. Tweak Java classes and main menu
 1. Further development
+
+Additional pages:
+
+1. [Configuring MS SQL Express Server](Configuring-MS-SQL-Express)
