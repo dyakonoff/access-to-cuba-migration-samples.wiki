@@ -19,3 +19,5 @@ Now, after we have MS SQL Server and SQL Server Management studio installed, we 
       ![mssql-network-configuration](images/mssql-network-configuration.png)
 
 You might need to configure Windows firewall as well, to make the connection possible. However, in default firewall configuration this is not required.
+
+[next →](Northwind-Application-Overview)

@@ -8,4 +8,12 @@ Northwind DB is quite complex _(for an example)_ MS Access application that cons
 
 ![northwind-db-structure](images/northwind-db-structure.png)
 
+Let's have a look at the user interface of the Northwind application, taking one browsing grid and one input form as an example.
+
 ![northwind-access-app](images/northwind-access-app.png)
+
+The application has a classic layout for MS Access: the navigation panel on the left and browsing/input forms and reports on the right.
+
+If you are curious about how to migrate the MS Access app yourself follow the guide or simply download the result from [here](https://github.com/dyakonoff/access-to-cuba-migration-samples/tree/master/northwind4cuba).
+
+[next →](Prepare-Access-DB)
