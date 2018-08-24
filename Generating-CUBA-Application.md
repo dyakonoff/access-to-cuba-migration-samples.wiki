@@ -51,30 +51,60 @@ Allow CUBA studio to create service tables in the DB.
 
 ![migration-select-tables](images/migration-select-tables.png)
 
-Select the tables that need to be imported to  the CUBA application.
-
 ![cuba-05-select-all-tables](images/cuba-05-select-all-tables.png)
 
-Review the mapping scheme and disable fieds import if you don't need them in the CUBA app. *Good examples are `"SSMA_Timestamp"` service columns that SSNA creates during database migration by default.*
+**6.** On this step we can review the mapping scheme and disable fields import if we don't need them in the CUBA app. However, in the Northwind's case we don't need to disable any other fields at this step.
 
 ![cuba-05-review-tables-to-import-01](images/cuba-05-review-tables-to-import-01.png)
 
-Select what general  UI screens need to be generated.
+**7.** Besides that, at this stage, we can make a fine grained mapping tune on the level of separate entities and their fields. For example, by a convention all entities in CUBA should be named in singular form, mainly because Studio auto-generates default strings used in the User Interface: for example in menu items and screen names. So, we should modify entities to be called in the singular form (if you haven't renamed this tables in the Access database on the previous steps):
+
+* CUSTOMERS
+* EMPLOYEES
+* INVENTORY_TRANSACTIONS
+* INVENTORY_TRANSACTION_TYPES
+* INVOICES
+* ORDERS
+* ORDER_DETAILS
+* PRIVILEGES_
+* PRODUCTS
+* PURCHASE_ORDERS
+* PURCHASE_ORDER_DETAILS
+* SALES_REPORTS
+* SHIPPERS
+* STRINGS _(let's name entity class as a NwString)_
+* SUPPLIERS
+
+ Select the table - click the **Edit mapping** button - Edit the class name to a singular form - Click **OK**
+
+![migration-correcting-class-names](images/migration-correcting-class-names.png)
+
+**8.** Another thing we can adjust at this stage is **Instance Name** - this is a string representation of an entity (record), that will be displayed in UI, for example, in a table cell or a dropdown list. Select the **PRODUCTS** table - click **Edit mapping** - select the **PRODUCT_NAME** field in the **Instance name** column combobox - **OK**.
+
+![migration-set-entity-name](images/migration-set-entity-name.png)
+
+**9.** We can repeat this for all desired tables. Otherwise, we will be able to modify everything later on, so no worries if we have forgotten anything or did anything wrong. Click **Next**.
+
+**10.** At this stage we can automatically generate CRUD screens for the entities to be able to manipulate with data. Currently CUBA offers the following standard screen templates:
+
+* **None** means that no UI screens wil be generated for the entity;
+* **Browser** is a screen for viewing a list of records from a database, it includes data filter and supports paging by default;
+* **Editor** is a screen for viewing or editing an individual record;
+* **Browser and Editor** just means that both screens will be generated;
+* **Single screen** embeds editor in a browser screen, so you see a list of records on the left and details of the selected record on the right.
+
+_Note: Studio supports custom screen templates. These custom screens can be created later in Studio IDE or manually. It is also worth mentioning that you can modify any generated screen later in Studio and IDE._
+
+Configure screens in the following way and click **Next**.
 
 ![cuba-06-ui-screens-to-create](images/cuba-06-ui-screens-to-create.png)
 
-Run the scripts.
+**11.** Click **Run all scripts** and wait until entity classes, CRUD screens will be generates and update scripts will be run.
 
 ![cuba-07-run-all-scripts](images/cuba-07-run-all-scripts.png)
 
-#### 4. Set name patterns for entities generated
+From this stage we can already see the working application with auto-generated standard UI.
 
-![cuba-08-set-entity-names](images/cuba-08-set-entity-names.png)
+However, there are couple more easy steps to be done to make the application looking better.
 
-#### 5. Edit main menu entries
-
-![cuba-09-update-web-menu](images/cuba-09-update-web-menu.png)
-
-#### 6. Run application and see how it works
-
-![cuba-10-cuba-app-running](images/cuba-10-cuba-app-running.png)
+[next →](Polishing-CUBA-application)
