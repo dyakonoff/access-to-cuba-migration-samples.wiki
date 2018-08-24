@@ -29,4 +29,4 @@ Next steps to make the full functional CUBA application that could replace MS Ac
 1. Add business-logic required to the new CUBA application.
 1. Edit auto-generated UI screens in CUBA application.
 
-[next →]()
+[next →](Configuring-MS-SQL-Express)
