@@ -39,3 +39,5 @@ Manually check that migration was completed properly.
 ![Access-07-migration-result-2](images/Access-07-migration-result-2.png)
 
 Now we can run a SSMA DB conversion wizard. But don’t forget to close the database in MS Access first!
+
+[next →](Configuring-MS-SQL-Express)

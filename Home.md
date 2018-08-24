@@ -12,7 +12,6 @@ CUBA platform is not just a no-code or a low-code platform that hides everything
 
 As the result, most routine operations will be handled by CUBA Studio. However, business logic along with specific screens design will be transferred to the new application manually.
 
-1. [Configuring MS SQL Express Server](Configuring-MS-SQL-Express)
 1. [Northwind Application overview](Northwind-Application-Overview)
 1. [Prepare MS Access DB for migration](Prepare-Access-DB)
 1. [Configuring MS SQL Express Server](Configuring-MS-SQL-Express)
@@ -29,4 +28,4 @@ Next steps to make the full functional CUBA application that could replace MS Ac
 1. Add business-logic required to the new CUBA application.
 1. Edit auto-generated UI screens in CUBA application.
 
-[next →](Configuring-MS-SQL-Express)
+[next →](Northwind-Application-Overview)

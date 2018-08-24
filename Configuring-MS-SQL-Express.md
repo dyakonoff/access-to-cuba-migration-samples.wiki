@@ -20,4 +20,4 @@ Now, after we have MS SQL Server and SQL Server Management studio installed, we 
 
 You might need to configure Windows firewall as well, to make the connection possible. However, in default firewall configuration this is not required.
 
-[next →](Northwind-Application-Overview)
+[next →](Migrating-DB-with-SSMA)
