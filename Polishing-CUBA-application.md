@@ -1,4 +1,4 @@
-#### 4. Set name patterns for entities generated
+**1.** At this stage we already can launch the CUBA application. Click **Run - Start application server** in the main menu 
 
 ![cuba-08-set-entity-names](images/cuba-08-set-entity-names.png)
 

@@ -1,1 +1,1 @@
-text
+Now you have the full freedom to enhance your application further. CUBA Platform doesn't restrict modifications of the generated source code and even the source code of the platform. You can also integrate any 3rd party technology existing in the vast Java universe.
