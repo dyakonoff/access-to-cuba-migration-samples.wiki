@@ -107,4 +107,4 @@ From this stage we can already see the working application with auto-generated s
 
 However, there are couple more easy steps to be done to make the application looking better.
 
-[next →](Polishing-CUBA-application)
+[next →](First-launch)

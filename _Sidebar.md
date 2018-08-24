@@ -5,5 +5,6 @@
 1. [Configuring MS SQL Express Server](Configuring-MS-SQL-Express)
 1. [Migrate Access database to MS SQL with SSMA tool](Migrating-DB-with-SSMA)
 1. [Generating CUBA application](Generating-CUBA-Application)
-1. [Polishing CUBA application](Polishing-CUBA-application)
+1. [First launch](First-launch)
+1. [Updating application's look and feel](Updating-application's-look-and-feel)
 1. [Further development](Further-development)
