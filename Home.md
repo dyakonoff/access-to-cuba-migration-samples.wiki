@@ -1,4 +1,4 @@
-# MS Access to CUBA migration, step-by-step guide
+## MS Access to CUBA migration, step-by-step guide
 
 This tutorial provides a step by step guide, explaining how you can migrate your MS Access application to [CUBA Platform](https://www.cuba-platform.com/) with minimum efforts.
 
