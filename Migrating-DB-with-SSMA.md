@@ -65,6 +65,8 @@ If we have to save images and files into CUBA entities, then `FileDescriptor [sy
 
 ![Review results](images/ssma-review-results-1.png)
 
+#### 11. Migration is completed
+
 ![Review results](images/ssma-review-results-2.png)
 
 [next →](Generating-CUBA-Application)
